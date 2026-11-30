@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-11-27T23:10:42",
+  "fetched_at": "2026-11-30T23:27:40",
   "requested_start": "2006-01-03",
-  "latest_trading_day": "2026-11-27",
-  "rows": 5259,
+  "latest_trading_day": "2026-11-30",
+  "rows": 5260,
   "columns": 24,
   "per_column_source": {
     "SPY": "yfinance",

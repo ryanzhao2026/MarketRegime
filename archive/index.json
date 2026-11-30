@@ -68,5 +68,12 @@
     "regime": "Neutral",
     "regime_score": 42.07103391688264,
     "confidence": 60.29349900371454
+  },
+  {
+    "asof": "2026-11-30",
+    "model_version": "v2",
+    "regime": "Neutral",
+    "regime_score": 44.09988293300202,
+    "confidence": 69.77585292779115
   }
 ]
