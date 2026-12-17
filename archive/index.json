@@ -152,5 +152,12 @@
     "regime": "Bear",
     "regime_score": 37.573033936575285,
     "confidence": 66.37444340657447
+  },
+  {
+    "asof": "2026-12-16",
+    "model_version": "v2",
+    "regime": "Bear",
+    "regime_score": 38.7980873593763,
+    "confidence": 62.07450299845836
   }
 ]

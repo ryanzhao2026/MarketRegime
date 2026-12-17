@@ -1,0 +1,40 @@
+{
+  "model_version": "v2",
+  "asof": "2026-12-16",
+  "regime": "Bear",
+  "regime_cn": "熊市",
+  "regime_score": 38.7980873593763,
+  "confidence": 62.07450299845836,
+  "pillars": {
+    "breadth": 49.32,
+    "safety": 49.05,
+    "risk_on": 48.65,
+    "stability": 31.75,
+    "trend": 21.91
+  },
+  "contributions": {
+    "breadth": -0.14,
+    "safety": -0.19,
+    "risk_on": -0.2,
+    "stability": -3.65,
+    "trend": -7.02
+  },
+  "readings": {
+    "vix": 23.77,
+    "term_structure": 0.9479838709677418,
+    "term_structure_state": "轻度 contango",
+    "credit_spread": 1.48,
+    "credit_source": "CREDIT_SPREAD",
+    "credit_label": "信用平稳",
+    "dollar_source": "DXY_BROAD",
+    "dxy_chg63_pct": 2.1210082371936334,
+    "skew": -0.09151876984785445,
+    "drawdown_pct": -10.645753378942102,
+    "avg_corr": 0.4937289462782888
+  },
+  "drivers_positive": [],
+  "drivers_negative": [
+    "趋势偏弱（22/100，趋势成型）",
+    "波动率抬升（68/100，VIX 23.8）"
+  ]
+}
