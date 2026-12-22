@@ -1,0 +1,42 @@
+{
+  "model_version": "v2",
+  "asof": "2026-12-21",
+  "regime": "Neutral",
+  "regime_cn": "中性震荡",
+  "regime_score": 52.4794712550158,
+  "confidence": 89.57855332223163,
+  "pillars": {
+    "breadth": 63.56,
+    "risk_on": 58.67,
+    "safety": 53.04,
+    "stability": 51.45,
+    "trend": 40.27
+  },
+  "contributions": {
+    "breadth": 2.71,
+    "risk_on": 1.3,
+    "safety": 0.61,
+    "stability": 0.29,
+    "trend": -2.43
+  },
+  "readings": {
+    "vix": 17.0,
+    "term_structure": 0.7565961492750177,
+    "term_structure_state": "正常 contango",
+    "credit_spread": 1.48,
+    "credit_source": "CREDIT_SPREAD",
+    "credit_label": "信用平稳",
+    "dollar_source": "DXY_BROAD",
+    "dxy_chg63_pct": 1.912314485844946,
+    "skew": 0.03304340631267836,
+    "drawdown_pct": -6.110975625409132,
+    "avg_corr": 0.516233567418261
+  },
+  "drivers_positive": [
+    "广度 相对占优（64/100，贡献 +2.7pp）",
+    "跨资产 相对占优（59/100，贡献 +1.3pp）"
+  ],
+  "drivers_negative": [
+    "趋势 相对拖累（40/100，贡献 -2.4pp）"
+  ]
+}
