@@ -1,0 +1,41 @@
+{
+  "model_version": "v2",
+  "asof": "2026-12-28",
+  "regime": "Bull",
+  "regime_cn": "牛市",
+  "regime_score": 61.807711174665876,
+  "confidence": 68.84908721598202,
+  "pillars": {
+    "stability": 71.58,
+    "breadth": 66.88,
+    "risk_on": 65.3,
+    "trend": 55.14,
+    "safety": 52.68
+  },
+  "contributions": {
+    "stability": 4.32,
+    "breadth": 3.38,
+    "risk_on": 2.3,
+    "trend": 1.28,
+    "safety": 0.54
+  },
+  "readings": {
+    "vix": 15.43,
+    "term_structure": 0.7346938775510203,
+    "term_structure_state": "正常 contango",
+    "credit_spread": 1.48,
+    "credit_source": "CREDIT_SPREAD",
+    "credit_label": "信用平稳",
+    "dollar_source": "DXY_BROAD",
+    "dxy_chg63_pct": 0.9813928902248525,
+    "skew": -0.027233566472736927,
+    "drawdown_pct": -5.199656008933495,
+    "avg_corr": 0.5241363600350438
+  },
+  "drivers_positive": [
+    "广度健康（67/100，广度中性偏强）",
+    "跨资产 Risk-On（65/100，信用平稳）",
+    "波动率受控（28/100，正常波动）"
+  ],
+  "drivers_negative": []
+}
