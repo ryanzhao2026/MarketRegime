@@ -201,5 +201,12 @@
     "regime": "Bull",
     "regime_score": 60.63785552008035,
     "confidence": 64.73056485852383
+  },
+  {
+    "asof": "2026-12-30",
+    "model_version": "v2",
+    "regime": "Neutral",
+    "regime_score": 54.27060276021312,
+    "confidence": 78.94949964393265
   }
 ]
